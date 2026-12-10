@@ -6,7 +6,7 @@ Dans le cadre de mon Master 1 en économie appliquée à l’Université Paris C
 
 **Mehdi Aït-Mesbah** · Étude de cas pédagogique · 7 618 lignes de ventes · 20 trimestres
 
-[Diaporama de synthèse](presentation.pdf) · [Analyse sous R](scripts/analysis.R) · [Dictionnaire des données](data/README.md) · [Résultats](resultats/)
+[presentation](presentation.pdf) · [Analyse sous R](scripts/analysis.R) · [Dictionnaire des données](data/README.md) · [Résultats](resultats/)
 
 ## Moins de ventes, une part stable
 
